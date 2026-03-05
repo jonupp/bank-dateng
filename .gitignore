@@ -1,0 +1,6 @@
+bank_dateng/target/
+bank_dateng/dbt_packages/
+bank_dateng/logs/
+bank_dateng/dev.duckdb
+.idea
+.venv

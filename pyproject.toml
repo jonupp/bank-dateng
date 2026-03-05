@@ -1,0 +1,20 @@
+[project]
+name = "bank-dateng"
+version = "1.0.0"
+description = "Simple Banking Demo Project."
+requires-python = ">=3.10"
+dependencies = [
+    "dbt-duckdb>=1.10.1",
+    "duckdb>=1.4.4",
+    "faker>=40.8.0",
+    "matplotlib>=3.10.8",
+    "streamlit>=1.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.4",
+]
+
+[tool.ruff.lint]
+extend-select = ["I"]
